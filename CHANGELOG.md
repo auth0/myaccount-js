@@ -1,5 +1,13 @@
 # Change Log
 
+## [v1.0.0-beta.5](https://github.com/auth0/myaccount-js/tree/v1.0.0-beta.5) (2026-12-08)
+
+[Full Changelog](https://github.com/auth0/myaccount-js/compare/v1.0.0-beta.4...v1.0.0-beta.5)
+
+### Features
+
+- New `organizations` client on `MyAccountClient` with `list()` and `create()`. `list()` returns a paginated list of the organizations the authenticated user belongs to and supports `from` and `take`. `create()` creates an organization from the tenant's default organization template and adds the authenticated user as its first member, with optional `display_name` and `branding`, along with the related `Organization`, `OrganizationBranding` and `OrganizationBrandingColors` types [#32](https://github.com/auth0/myaccount-js/pull/32)
+
 ## [v1.0.0-beta.4](https://github.com/auth0/myaccount-js/tree/v1.0.0-beta.4) (2026-11-18)
 
 [Full Changelog](https://github.com/auth0/myaccount-js/compare/v1.0.0-beta.3...v1.0.0-beta.4)
