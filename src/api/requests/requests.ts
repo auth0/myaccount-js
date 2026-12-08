@@ -152,6 +152,34 @@ export interface CreateConsentSigningKeyRequestContent {
 /**
  * @example
  *     {
+ *         from: "from",
+ *         take: 1
+ *     }
+ */
+export interface ListOrganizationsRequestParameters {
+    /** Cursor for pagination - start retrieving results from this point */
+    from?: string | null;
+    /** Number of results to return (1-100) */
+    take?: number | null;
+}
+
+/**
+ * @example
+ *     {
+ *         name: "name"
+ *     }
+ */
+export interface CreateOrganizationRequestContent {
+    /** The name (slug) of the organization. May contain only lowercase letters, digits, hyphens, and underscores, must start and end with a letter or digit, and cannot start with 'org_'. */
+    name: string;
+    /** The human-readable display name of the organization. */
+    display_name?: string;
+    branding?: MyAccount.OrganizationBranding;
+}
+
+/**
+ * @example
+ *     {
  *         fields: ["given_name"],
  *         include_fields: "true"
  *     }
